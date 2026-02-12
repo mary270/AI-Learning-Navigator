@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+streamlit
+requests
+networkx
+matplotlib
+google-generativeai
+python-dotenv
